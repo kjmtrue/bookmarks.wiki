@@ -5,6 +5,7 @@
 ```systemctl enable supervisord```
 
 Edit file config
+
 ```vi /etc/supervisord.conf```
 
 ```
@@ -13,6 +14,7 @@ files = supervisord.d/*.conf
 ```
 
 Add file config
+
 ```vi /etc/supervisord.d/name-worker.conf```
 
 ```
