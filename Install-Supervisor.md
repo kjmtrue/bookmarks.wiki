@@ -22,3 +22,11 @@ Add file config
 command=php artisan queue:listen --env=production --timeout=0 --tries=2
 directory=/home/domains/your-domain.com/public_html
 ```
+
+Restart
+
+```service supervisord restart```
+
+Check it
+
+```supervisorctl```
