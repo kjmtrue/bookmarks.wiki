@@ -4,9 +4,9 @@
 
 ```systemctl enable supervisord```
 
+Edit file config
 ```vi /etc/supervisord.conf```
 
-Edit
 ```
 [include]
 files = supervisord.d/*.conf
