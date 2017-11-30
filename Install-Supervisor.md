@@ -1,5 +1,7 @@
 ```yum install supervisor -y```
+
 ```service supervisord start```
+
 ```systemctl enable supervisord```
 
 ```vi /etc/supervisord.conf```
