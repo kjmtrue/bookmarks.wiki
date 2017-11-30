@@ -105,12 +105,6 @@ server {
         expires 30d;
         break;
     }
-
-    error_page 403 /403.html;
-    location = /403.html {
-        root /usr/share/nginx/html;
-        allow all;
-    }
 }
 ```
 
@@ -191,12 +185,6 @@ server {
         access_log off;
         expires 30d;
         break;
-    }
-
-    error_page 403 /403.html;
-    location = /403.html {
-        root /usr/share/nginx/html;
-        allow all;
     }
 }
 ```
