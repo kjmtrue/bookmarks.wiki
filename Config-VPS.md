@@ -5,3 +5,11 @@
 `-bash: ./my_script: /bin/bash^M: bad interpreter: No such file or directory`
 
 `sed -i -e 's/\r$//' scriptname.sh`
+
+# Install 
+
+## Install wget
+`yum install wget`
+
+## Install Zip
+`yum install zip unzip`
