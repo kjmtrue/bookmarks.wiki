@@ -13,3 +13,6 @@
 
 ## Install Zip
 `yum install zip unzip`
+
+## Fix php session
+`chmod 0777 /var/lib/php/session`
