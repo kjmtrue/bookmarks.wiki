@@ -60,3 +60,35 @@ START SLAVE
 ```
 SHOW SLAVE STATUS\G
 ```
+
+# Multi-Source Replication
+Edit my.cnf
+```
+gtid-domain-id=1
+gtid-ignore-duplicates=ON
+```
+
+```
+CHANGE MASTER 's-102' TO  MASTER_HOST='192.168.56.102', 
+ MASTER_USER='repl', MASTER_PASSWORD='repl',
+ master_use_gtid=slave_pos;
+```
+
+Start Slave
+```
+START SLAVE 's-102';
+```
+
+Show Status
+```
+SHOW SLAVE 's-102' STATUS\G
+```
+
+ALL
+```
+SHOW ALL SLAVES STATUS\G
+STOP ALL SLAVES;
+START ALL SLAVES;
+```
+
+
