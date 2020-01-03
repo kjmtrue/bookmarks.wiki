@@ -90,5 +90,8 @@ SHOW ALL SLAVES STATUS\G
 STOP ALL SLAVES;
 START ALL SLAVES;
 ```
-
+### Fix error
+```
+STOP SLAVE 'newshop'; SET @@default_master_connection = 'newshop'; SET GLOBAL SQL_SLAVE_SKIP_COUNTER = 1; START SLAVE 'newshop'; SET @@default_master_connection = '';
+```
 
