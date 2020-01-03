@@ -95,3 +95,4 @@ START ALL SLAVES;
 STOP SLAVE 'newshop'; SET @@default_master_connection = 'newshop'; SET GLOBAL SQL_SLAVE_SKIP_COUNTER = 1; START SLAVE 'newshop'; SET @@default_master_connection = '';
 ```
 
+[How To Skip Certain Errors In MySQL Replication](https://www.howtoforge.com/how-to-skip-certain-errors-in-mysql-replication)
